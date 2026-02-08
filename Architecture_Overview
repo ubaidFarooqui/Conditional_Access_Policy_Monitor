@@ -1,0 +1,12 @@
+Microsoft Entra ID Tenant
+        |
+        |  (Application Permissions)
+        v
+Microsoft Graph API
+        |
+        v
+PowerShell Scripts
+        |
+        ├── Export CA Policies (JSON)
+        ├── Baseline Comparison
+        └── Misconfiguration Analysis
